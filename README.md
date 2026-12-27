@@ -1,16 +1,14 @@
 <div align="center">
 
-<!-- CYBERSECURITY & AI HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:090d16,45:0e7490,100:6d28d9&height=230&section=header&text=MUHAMMAD%20REINALDI&fontSize=44&fontColor=00f7ff&fontAlignY=40&desc=CYBERSECURITY%20%E2%80%A2%20AI%20ENGINEERING%20%E2%80%A2%20BACKEND%20SYSTEMS&descAlignY=65&descSize=15&animation=twinkling" width="100%" />
+<h1>Hi 👋, I'm Muhammad Reinaldi</h1>
+<p><b>D3 Manajemen Informatika @ Politeknik Negeri Sriwijaya (Polsri) • Cybersecurity & AI Enthusiast</b></p>
 
-<!-- DYNAMIC TYPING TERMINAL -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=00F7FF&background=090D1600&center=true&vCenter=true&width=720&lines=%5Broot%40polsri%5D%23+whoami+%E2%86%92+Cybersecurity+%26+AI+Builder;%5Broot%40polsri%5D%23+target+%E2%86%92+CompTIA+Security%2B+%7C+AppSec+%7C+LLM+Security;%5Broot%40polsri%5D%23+stack+%E2%86%92+Python+%E2%80%A2+FastAPI+%E2%80%A2+Docker+%E2%80%A2+Gemini+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=620&lines=Learning+Cybersecurity+one+CTF+at+a+time;Building+AI+%26+Security+Projects;Currently+chasing+CompTIA+Security%2B;Open+to+collabs+%26+freelance+work" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
-<!-- TOP BADGES -->
 <p>
   <a href="https://www.linkedin.com/in/muhammad-reinaldi-320834381/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -28,26 +26,20 @@
 
 ---
 
-### 🖥️ System Profile (`neofetch`)
+### 🧑‍💻 About Me & Cybersecurity Journey
 
 <table>
   <tr>
-    <td width="55%" valign="top">
-
-```yaml
-OS        : Kali Linux / Windows 11
-Host      : Politeknik Negeri Sriwijaya (Polsri)
-Major     : D3 Manajemen Informatika
-Location  : Palembang, Indonesia
-Role      : Cybersecurity & AI Developer
-Focus     : AppSec, PII Privacy, FinTech Sandbox, LLM
-Certs     : Elements of AI, IBM SkillsBuild,
-            Google Cloud, Cisco NetAcad, Dicoding
-Next Goal : CompTIA Security+
-```
-
-</td>
-    <td width="45%" valign="center" align="center">
+    <td width="60%" valign="top">
+      <ul>
+        <li>🎓 Studying <b>D3 Manajemen Informatika</b> at <b>Politeknik Negeri Sriwijaya (Polsri)</b>, Palembang</li>
+        <li>🔐 Diving into <b>Cybersecurity</b> — working my way toward <b>CompTIA Security+</b></li>
+        <li>🤖 Exploring <b>AI/ML & Privacy</b>, completed the <i>Elements of AI</i> certificate (University of Helsinki)</li>
+        <li>📜 Actively learning through <b>IBM SkillsBuild</b>, <b>Google Cloud Skills Boost</b>, <b>Cisco NetAcad</b>, and <b>Dicoding</b></li>
+        <li>💼 Open to collaborations, CTF teams, and freelance projects</li>
+      </ul>
+    </td>
+    <td width="40%" valign="center" align="center">
       <a href="https://tryhackme.com/p/enphiliaa223" target="_blank">
         <img src="https://tryhackme-badges.s3.amazonaws.com/enphiliaa223.png" alt="TryHackMe Badge" width="95%" />
       </a>
@@ -128,8 +120,9 @@ Next Goal : CompTIA Security+
 
 ---
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:0e7490,100:090d16&height=100&section=footer" width="100%" />
+<p align="center">
+  <i>"Banyak hal yang tak bisa digambarkan oleh kata-kata. Begitu pula perasaan."</i>
+</p>
+<p align="center">
+  <b>"Stay curious, keep breaking things to learn how to protect them."</b>
+</p>
