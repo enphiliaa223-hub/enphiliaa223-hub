@@ -153,6 +153,15 @@
 
 ---
 
+### 🤖 Personal AI Dev Team
+
+- **Antigravity** — Lead AI Pair Programmer & Architecture
+- **OpenCode** — Terminal & Repo Automation
+- **Kilo Code** — Rapid Prototyping & Refactoring
+- **CodeBuddy** — Debugging & Code Review
+
+---
+
 <p align="center">
   <i>"Banyak hal yang tak bisa digambarkan oleh kata-kata. Begitu pula perasaan."</i>
 </p>
