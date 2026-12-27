@@ -71,7 +71,10 @@
 ---
 
 ### 📌 Featured Projects
+- **[TopUp Sandbox (`topup-sandbox`)](https://github.com/enphiliaa223-hub/topup-sandbox)** — Sandbox pembayaran FastAPI + SQLite + HTMX untuk integrasi VA, QRIS, e-Wallet, simulasi operator (sukses/gagal/timeout), verifikasi signature (MD5/HMAC), webhook deduplication, idempotency, dan Docker.
 - **[Sentiment Analysis Capstone (Langflow)](https://github.com/enphiliaa223-hub/sentiment-analysis-langflow)** — Pipeline 2-tahap berbasis Google Gemini untuk merangkum review produk, klasifikasi sentimen, dan menghasilkan rekomendasi bisnis.
+- **Isyarat** — Proyek pengenalan bahasa isyarat berbasis AI/Computer Vision untuk membantu aksesibilitas komunikasi.
+- **Redaksi PII** — Sistem deteksi dan penyamaran (*redaction*) Personally Identifiable Information (PII) untuk menjaga privasi dan keamanan data dokumen.
 
 
 ---
