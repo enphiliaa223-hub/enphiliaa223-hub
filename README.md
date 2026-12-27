@@ -155,10 +155,24 @@
 
 ### 🤖 Personal AI Dev Team
 
-- **Antigravity** — Lead AI Pair Programmer & Architecture
-- **OpenCode** — Terminal & Repo Automation
-- **Kilo Code** — Rapid Prototyping & Refactoring
-- **CodeBuddy** — Debugging & Code Review
+<p align="left">
+  <img src="https://img.shields.io/badge/Antigravity-Lead%20AI%20Architect-0e7490?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCode-Terminal%20%26%20Automation-111927?style=for-the-badge&logo=gnubash&logoColor=00F7FF" />
+  <img src="https://img.shields.io/badge/Kilo%20Code-Prototyping%20%26%20Refactor-6d28d9?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeBuddy-Debug%20%26%20Review-059669?style=for-the-badge&logo=robotframework&logoColor=white" />
+</p>
+
+---
+
+### 🏅 Achievements & Web Projects
+
+- 🏆 **Elements of AI Certified** — University of Helsinki
+- 🔐 **TryHackMe Active Player** — Hands-on CTF & Security Labs ([Profile](https://tryhackme.com/p/enphiliaa223))
+- 🎓 **Multi-Platform Tech Badges** — IBM SkillsBuild, Google Cloud Skills Boost, Cisco NetAcad, & Dicoding
+- 🌐 **Web & API Builds**:
+  - **[TopUp Sandbox Web Dashboard](https://github.com/enphiliaa223-hub/topup-sandbox)** — HTMX + FastAPI real-time payment & webhook testing dashboard (`v1.0.0`)
+  - **[Redaksi PII](https://github.com/enphiliaa223-hub/redaksi-pii)** — Web API untuk deteksi & redaksi data sensitif (PII)
+  - **[Sentiment Analysis Capstone](https://github.com/enphiliaa223-hub/sentiment-analysis-langflow)** — Aplikasi analisis sentimen 2-tahap berbasis Google Gemini & Langflow
 
 ---
 
