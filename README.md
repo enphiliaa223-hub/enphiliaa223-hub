@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0e7490,100:6d28d9&height=190&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Muhammad%20Reinaldi&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=D3%20Manajemen%20Informatika%20%40%20Polsri%20%7C%20Cybersecurity%20%26%20AI%20Enthusiast&descAlignY=63&descSize=15&animation=fadeIn" width="100%" />
+<h1><code>&lt;Muhammad_Reinaldi /&gt;</code></h1>
+<p><code>[0x01] D3 Manajemen Informatika @ Politeknik Negeri Sriwijaya • Cybersecurity &amp; AI</code></p>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=Learning+Cybersecurity+one+CTF+at+a+time;Building+AI+%2B+Security+%2B+Backend+Projects;Currently+chasing+CompTIA+Security%2B;Open+to+collabs+%26+freelance+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=680&lines=Learning+Cybersecurity+one+CTF+at+a+time;Building+AI+%2B+Security+%2B+Backend+Projects;Currently+chasing+CompTIA+Security%2B;Open+to+collabs+%26+freelance+work" alt="Typing SVG" />
 </a>
 
 <br/>
