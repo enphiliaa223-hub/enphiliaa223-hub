@@ -1,10 +1,9 @@
 <div align="center">
 
-<h1>Hi 👋, I'm Muhammad Reinaldi</h1>
-<p><b>D3 Manajemen Informatika @ Politeknik Negeri Sriwijaya (Polsri) • Cybersecurity & AI Enthusiast</b></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0e7490,100:6d28d9&height=190&section=header&text=Hi%20%F0%9F%91%8B%2C%20I'm%20Muhammad%20Reinaldi&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=D3%20Manajemen%20Informatika%20%40%20Polsri%20%7C%20Cybersecurity%20%26%20AI%20Enthusiast&descAlignY=63&descSize=15&animation=fadeIn" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=620&lines=Learning+Cybersecurity+one+CTF+at+a+time;Building+AI+%26+Security+Projects;Currently+chasing+CompTIA+Security%2B;Open+to+collabs+%26+freelance+work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=650&lines=Learning+Cybersecurity+one+CTF+at+a+time;Building+AI+%2B+Security+%2B+Backend+Projects;Currently+chasing+CompTIA+Security%2B;Open+to+collabs+%26+freelance+work" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,6 +18,7 @@
   <a href="https://www.instagram.com/reinaldipinkman/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
+  <img src="https://img.shields.io/badge/Palembang%2C%20ID-0f172a?style=for-the-badge&logo=googlemaps&logoColor=00F7FF" />
   <img src="https://komarev.com/ghpvc/?username=enphiliaa223-hub&label=VIEWS&color=6d28d9&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -32,11 +32,12 @@
   <tr>
     <td width="60%" valign="top">
       <ul>
-        <li>🎓 Studying <b>D3 Manajemen Informatika</b> at <b>Politeknik Negeri Sriwijaya (Polsri)</b>, Palembang</li>
-        <li>🔐 Diving into <b>Cybersecurity</b> — working my way toward <b>CompTIA Security+</b></li>
-        <li>🤖 Exploring <b>AI/ML & Privacy</b>, completed the <i>Elements of AI</i> certificate (University of Helsinki)</li>
-        <li>📜 Actively learning through <b>IBM SkillsBuild</b>, <b>Google Cloud Skills Boost</b>, <b>Cisco NetAcad</b>, and <b>Dicoding</b></li>
-        <li>💼 Open to collaborations, CTF teams, and freelance projects</li>
+        <li>🎓 Mahasiswa <b>D3 Manajemen Informatika</b> di <b>Politeknik Negeri Sriwijaya (Polsri)</b>, Palembang</li>
+        <li>🔐 Mendalami <b>Cybersecurity & AppSec</b> — aktif bermain CTF dan mengejar sertifikasi <b>CompTIA Security+</b></li>
+        <li>🤖 Antusias di bidang <b>AI / Machine Learning</b>, lulus sertifikasi <i>Elements of AI</i> (University of Helsinki)</li>
+        <li>🧩 Membangun berbagai proyek nyata: <b>Payment Sandbox (FastAPI)</b>, <b>Redaksi PII</b>, <b>Langflow + Gemini</b>, dan <b>Computer Vision</b></li>
+        <li>📜 Aktif mengumpulkan sertifikasi dari <b>IBM SkillsBuild</b>, <b>Google Cloud Skills Boost</b>, <b>Cisco NetAcad</b>, dan <b>Dicoding</b></li>
+        <li>💼 Terbuka untuk kolaborasi tim CTF, pengembangan proyek AI/Backend, maupun jasa freelance desain & akademik</li>
       </ul>
     </td>
     <td width="40%" valign="center" align="center">
@@ -93,11 +94,24 @@
 
 ---
 
-### 🛠️ Arsenal & Tech Stack
+### 🛠️ Programming Languages, Tools & Mastery
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,fastapi,js,linux,kali,docker,sqlite,mysql,git,github,gcp,vscode&theme=dark&perline=6" alt="Tech Stack Icons" />
 </div>
+
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
 
 ---
 
@@ -126,3 +140,5 @@
 <p align="center">
   <b>"Stay curious, keep breaking things to learn how to protect them."</b>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:0e7490,100:090d16&height=90&section=footer" width="100%" />
