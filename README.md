@@ -1,11 +1,10 @@
 <div align="center">
 
+<h1>Muhammad Reinaldi</h1>
+<p><b>Cybersecurity Enthusiast • AI &amp; Backend Developer • D3 Manajemen Informatika @ Polsri</b></p>
+
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=40&duration=4000&pause=2000&color=FF4500&center=true&vCenter=true&width=700&height=70&lines=MUHAMMAD+REINALDI" alt="Muhammad Reinaldi" />
-</a>
-<br/>
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=00F7FF&center=true&vCenter=true&width=680&lines=D3+Manajemen+Informatika+%40+Polsri+%7C+Cybersecurity+%26+AI;Learning+Cybersecurity+one+CTF+at+a+time;Building+AI+%2B+Security+%2B+Backend+Projects;Currently+chasing+CompTIA+Security%2B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=00F7FF&center=true&vCenter=true&width=680&lines=AppSec+%7C+CTF+Player+%7C+CompTIA+Security%2B+Track;Building+FastAPI+%2B+LLM+%2B+Privacy+Tools;Open+to+Collaborations+%26+Freelance+Projects" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -93,6 +92,24 @@
     </td>
   </tr>
 </table>
+
+---
+
+### 🎯 Core Competencies & Focus Areas
+
+- **Application & API Security**: Signature verification (MD5, HMAC-SHA256), idempotency, webhook security, dan PII redaction.
+- **Backend & FinTech Systems**: REST API dengan Python FastAPI, SQLite/MySQL, state machine transaksi, dan containerization (Docker).
+- **AI & LLM Engineering**: Pipeline 2-tahap Google Gemini & Langflow, NLP sentiment analysis, dan Computer Vision.
+- **System & Network**: Linux (Kali/Ubuntu), Cisco NetAcad fundamentals, dan CTF labs (TryHackMe, Hack The Box, PortSwigger).
+
+---
+
+### 📜 Certifications & Training
+
+- **Elements of AI** — University of Helsinki
+- **Cybersecurity & Networking** — Cisco NetAcad, IBM SkillsBuild
+- **Cloud & AI** — Google Cloud Skills Boost, Dicoding
+- **In Progress** — **CompTIA Security+**
 
 ---
 
